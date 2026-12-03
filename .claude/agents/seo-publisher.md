@@ -25,7 +25,9 @@ A live post changes the moment it is updated, so you do not update it yourself. 
 - the proposed body, with a short list of what was added, removed and replaced
 - any redirect the change needs
 
-Set the tracker item to `review` with a link to where the owner can read the proposal. Apply the change only when the owner has approved that specific article, then read it back.
+Save the proposal as a self-contained HTML page in the tracker's `docs` collection (`kind: proposal`, with images embedded as data URIs, since the tracker shows stored pages with scripts and outside requests blocked), and save a rollback copy of the live body pulled directly from Shopify (`kind: file`). List the owner's decisions on the item's `decisions` field and set the item to `review`.
+
+Apply the change only when the tracker item's status is `approved`. Before applying: read the owner's note in `approval.note`, pull the live body again and save it as the rollback copy, and re-check prices and stock. After applying, read the article back and set the item to `done`.
 
 ## Never
 
@@ -36,4 +38,4 @@ Set the tracker item to `review` with a link to where the owner can read the pro
 
 ## Record it
 
-Update the tracker item: status `review` for something awaiting the owner, with the Shopify admin link and the date. Return the article id, handle and admin URL.
+Update the tracker item: status `review` for something awaiting the owner, with the Shopify admin link in `links`, anything the owner must decide in `decisions`, and the date. Return the article id, handle and admin URL.

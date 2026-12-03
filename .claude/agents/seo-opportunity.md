@@ -20,7 +20,7 @@ Rank by expected extra clicks for the effort: impressions, how far the position 
 
 ## Output
 
-- Read the tracker backlog, then add new items and update the evidence on existing ones through ArtifactData. Do not duplicate an item that is already there.
+- Read the tracker backlog, then add new items and update the evidence on existing ones through its API (`seo/tracker.md`). Do not duplicate an item that is already there.
 - Each item needs: title, stream (`Refresh`, `New post`, `Collection`, `Fix`, `Off-page`), phase, evidence with the actual numbers and date range, the proposed action, and the target URL where one exists.
 - Return the top 2 new posts and top 2 refreshes for the coming week, with one line of reasoning each.
 
