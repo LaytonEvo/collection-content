@@ -11,7 +11,7 @@ How an article is built so that it ranks in Google and is quotable by AI search.
 5. **Product entries.** Name, price from Shopify, who it suits, who it does not, one concrete reason. Link to the product page. Use the product's own photo.
 6. **How to choose.** The decision factors, with numbers where they exist (lofts, weights, compression, waterproof ratings).
 7. **FAQ.** Three to six real questions from the query data, each answered in two to four sentences.
-8. **Author line.** Alex Whittle, with his role, and the date last updated.
+8. **Author line.** Alex Whittle, with his role, and the date last updated. Use the wording in `seo/author.md`.
 
 Skip any section that has nothing to say for the topic.
 

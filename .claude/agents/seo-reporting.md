@@ -31,4 +31,9 @@ Rules:
 
 ## Update
 
-Write the new headline numbers and date to the tracker's `meta/baseline` document. Read it first and pass its version when you write.
+Refresh what the tracker shows, in the shapes set out in `seo/tracker.md`. Read each document first and pass its version when you write.
+
+- `meta/history`: the last 13 complete weeks, the last 28 days and the 28 days before.
+- `pages`: the top 25 pages by clicks plus every blog post with 200 or more impressions, with refresh flags and the reason for each. Keep any `plan: true` the owner has set.
+- `current` on each item that has a `live_at`, so the owner can see whether the change worked.
+- `meta/links`: from the off-page agent's numbers.
