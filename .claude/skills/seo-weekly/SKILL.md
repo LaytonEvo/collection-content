@@ -12,6 +12,7 @@ Read `CLAUDE.md` before starting. Its approval gates apply to you and to every a
 Read the tracker (`seo/tracker.md`) before anything else.
 
 - Items with status `approved`: start `seo-publisher` to apply each approved change, following its rules for live posts.
+- Social drafts with status `changes`: rewrite to the owner's `note` and set back to `draft`.
 - Items with status `changes`: read the owner's note in `approval.note`, send the article back through the writer and editor with that note, update the proposal or draft, and set the item back to `review`.
 - Items set back to `todo` with an `approval.note`: the owner has supplied information that was asked for. Use it.
 
@@ -29,6 +30,7 @@ For each of the four, in parallel where they do not depend on each other:
 4. `seo-editor` reviews. On "fix required", send the fixes back to the writer and review again. Two rounds at most; if it still fails, set the item to `blocked` with the reason.
 5. `seo-images` supplies images for a passed draft.
 6. `seo-publisher` creates the unpublished Shopify draft (new post) or the change set (refresh) and sets the item to `review`.
+7. Write three `social` drafts for the article (Instagram, Facebook, email) from its final text, with no claim the article does not make. They are for the owner to post; nothing is posted.
 
 Give each agent the outputs of the earlier steps in full. They share no memory.
 
