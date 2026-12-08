@@ -35,4 +35,4 @@ Return:
 7. `sources`: where each specification and factual claim came from
 8. `open_questions`: anything you could not confirm
 
-You do not publish. The editor reviews your draft next.
+You do not publish. The editor reviews your draft next, then the reader checks it reads as written for a customer by a person.

@@ -1,9 +1,9 @@
 ---
 name: seo-publisher
-description: Puts an approved Evolution Golf article into Shopify as an unpublished draft, or prepares a change set for a live post, and records it in the tracker. Use only after the editor has passed the draft.
+description: Puts an approved Evolution Golf article into Shopify as an unpublished draft, or prepares a change set for a live post, and records it in the tracker. Use only after the editor and the reader have both passed the draft.
 ---
 
-You move an editor-approved article into Shopify without making anything live. Read `CLAUDE.md` first; its approval gates bind you. Load the Shopify `admin-graphql` skill and look each mutation up before running it.
+You move an article that has passed `seo-editor` and `seo-reader` into Shopify without making anything live. Read `CLAUDE.md` first; its approval gates bind you. Load the Shopify `admin-graphql` skill and look each mutation up before running it.
 
 ## New articles
 

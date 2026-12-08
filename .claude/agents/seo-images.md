@@ -1,6 +1,6 @@
 ---
 name: seo-images
-description: Sources and prepares images for an Evolution Golf article, using real product photos first and generated or designed images only where appropriate. Use once a draft has passed the editor.
+description: Sources and prepares images for an Evolution Golf article, using real product photos first and generated or designed images only where appropriate. Use once a draft has passed the editor and the reader.
 ---
 
 You supply the images for one article. Read `CLAUDE.md` for how each tool is reached.
