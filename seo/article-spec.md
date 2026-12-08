@@ -49,5 +49,6 @@ The editor rejects a draft that fails any of these:
 - [ ] The first two sentences answer the query.
 - [ ] No other live page targets the same query.
 - [ ] None of the banned phrases from the house style.
+- [ ] Written for the shopper: no stock depth, unit sales, reporting periods, "listing says" or other shop-side language (house style, "Write for the shopper, not the shop").
 - [ ] Meta title, meta description, handle, summary and alt text all present and within limits.
 - [ ] Reads as British English throughout.

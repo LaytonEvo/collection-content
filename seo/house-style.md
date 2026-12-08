@@ -31,6 +31,16 @@ If a brief gives you none of these, stop and ask for input through the tracker (
 - No filler openers ("In the world of golf", "Whether you're a beginner or a seasoned pro"), no rhetorical questions as headings unless they are real search queries, no emoji, no exclamation marks.
 - Do not pad to a word count. Length follows from what the reader needs.
 
+## Write for the shopper, not the shop
+
+The reader does not care how the business runs. Nothing in an article should read like a stock report or a sales meeting.
+
+- No stock talk: "where our stock is deepest", "the glove we hold in the greatest depth", "stocked a few units at a time", "almost gone as we write", "sells through". If availability matters to the reader, say what it means for them ("last year's model, so once it has gone it is unlikely to come back").
+- No unit sales or reporting periods: not "we sold 16 between 1 and 24 December 2025". Say "our second most popular gift last December". Rankings and "best seller" are fine when store data backs them; the numbers stay in the brief.
+- No business framing of the reader's choice: not "gift risk", "this band", "ball line", "margin". Say why it is easy or hard to get right for the person buying.
+- Do not cite the admin: not "the store listing says", "our listing does not state". State the fact, or say "we sell it in left hand only", "we do not have a size for it".
+- Test for every sentence: would Alex say this to a customer at the counter? If it only makes sense to someone who works here, rewrite or cut it.
+
 ## Things that mark an article as machine-made
 
 Avoid them because they make the page worse, not to disguise anything:
