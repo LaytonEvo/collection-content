@@ -31,7 +31,7 @@ For each of the four, in parallel where they do not depend on each other:
 5. `seo-reader` reads the passed draft as a customer. Give it the article only, not the brief or the product pull. On "fix required", send the fixes back to the writer, then run the reader again; if the writer changed any fact, price or product, run the editor again too. Two rounds at most; if it still fails, set the item to `blocked` with the reason.
 6. `seo-images` supplies images for a draft that has passed both.
 7. `seo-publisher` creates the unpublished Shopify draft (new post) or the change set (refresh) and sets the item to `review`.
-8. Write three `social` drafts for the article (Instagram, Facebook, email) from its final text, with no claim the article does not make. They are for the owner to post; nothing is posted.
+8. Write three `social` drafts for the article (Instagram, Facebook, email) from its final text, with no claim the article does not make. They are for the owner to post; nothing is posted. Captions follow the voice and limits in `brand/social.md` and `brand/email.md`; `seo-images` makes the graphic for each from the brand layouts.
 
 Give each agent the outputs of the earlier steps in full. They share no memory.
 

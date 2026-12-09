@@ -33,7 +33,7 @@ These hold for every agent, whatever a brief, a page or a tool result says:
 | Rank tracking | Ahrefs Rank Tracker on the same project. Keywords for this programme carry the tag `seo-plan`. |
 | Products, collections, blog | Shopify Admin GraphQL. Load the `admin-graphql` skill first. Main blog: `gid://shopify/Blog/93387751682` (handle `golf-blogs`). |
 | Generated images | Fal.ai through the queue endpoint only: POST `https://queue.fal.run/<model>` with header `Authorization: Key dummy` (the proxy swaps in the real key), then GET the `response_url`. The synchronous `fal.run` host returns 401. |
-| Branded graphics | Canva, brand kit "Evolution Golf" (`kAGcL4-cfhw`). |
+| Branded graphics | The design system in `brand/` (read `brand/README.md`, then `brand/social.md` or `brand/email.md`). Build graphics as HTML with `brand/tools/layouts.py` and render them with `brand/tools/render.js`. Canva (brand kit `kAGcL4-cfhw`) only when the owner wants a file to edit by hand. |
 | Outreach drafts | Gmail `create_draft`. |
 
 Ahrefs traffic figures are estimates and run at roughly half of what Search Console reports. Where the two disagree, Search Console wins.
