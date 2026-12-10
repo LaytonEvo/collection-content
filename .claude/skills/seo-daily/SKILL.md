@@ -37,4 +37,4 @@ No figures from Search Console or sales in the email.
 
 ## 4. Record
 
-Nothing else to write: the tracker logs each status change itself.
+Write one document to the tracker's `runs` collection so the Runs tab shows what happened. Create it at the start with `status: "running"` and replace it at the end. Id `<YYYY-MM-DD>-daily`. Fields (see `seo/tracker.md`): `kind`, `started`, `finished`, `status` (`ok`, `partial` when anything was skipped, `failed`), `summary` (two plain sentences for the owner), `published`, `applied`, `drafted`, `waiting`, `skipped`, `failed` (lists; each entry has `title` or `what`, an optional `url`, and `why`), `missing` (connections that were not available), and `email` (who the reminder went to, or why none was sent). No sales or Search Console figures in it.
