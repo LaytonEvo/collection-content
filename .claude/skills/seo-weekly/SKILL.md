@@ -1,6 +1,6 @@
 ---
 name: seo-weekly
-description: Runs the weekly Evolution Golf SEO cycle - review opportunities, produce 2 new posts and 2 refreshes as drafts for approval, check links, and report. Use when asked to run the weekly SEO work or any single stage of it.
+description: Runs the weekly Evolution Golf SEO cycle - review opportunities, produce 2 new posts and 2 refreshes as checked drafts, check links, and report. Use when asked to run the weekly SEO work or any single stage of it.
 ---
 
 # Weekly SEO run
@@ -30,8 +30,9 @@ For each of the four, in parallel where they do not depend on each other:
 4. `seo-editor` reviews. On "fix required", send the fixes back to the writer and review again. Two rounds at most; if it still fails, set the item to `blocked` with the reason.
 5. `seo-reader` reads the passed draft as a customer. Give it the article only, not the brief or the product pull. On "fix required", send the fixes back to the writer, then run the reader again; if the writer changed any fact, price or product, run the editor again too. Two rounds at most; if it still fails, set the item to `blocked` with the reason.
 6. `seo-images` supplies images for a draft that has passed both.
-7. `seo-publisher` creates the unpublished Shopify draft (new post) or the change set (refresh) and sets the item to `review`.
-8. Write three `social` drafts for the article (Instagram, Facebook, email) from its final text, with no claim the article does not make. They are for the owner to post; nothing is posted. Captions follow `seo/social-captions.md` (open with the reader's problem, give one tip away, no prices unless checked on the day) and the voice and limits in `brand/social.md` and `brand/email.md`; `seo-images` makes the graphic for each from the brand layouts.
+7. `seo-verifier` checks every fact against the live shop and outside sources. On `fail`, send its `fixes` to the writer, then run the editor, the reader and the verifier again. Two rounds at most; if it still fails, set the item to `blocked` with the reason. Never pass a draft forward with a failed check.
+8. `seo-publisher` creates the unpublished Shopify draft (new post) or the change set (refresh), writes the verifier's `checks` and `spot_checks` to the item, starts the 48-hour timer on a new post, and sets the item to `review`.
+9. Write three `social` drafts for the article (Instagram, Facebook, email) from its final text, with no claim the article does not make. They are for the owner to post; nothing is posted. Captions follow `seo/social-captions.md` (open with the reader's problem, give one tip away, no prices unless checked on the day) and the voice and limits in `brand/social.md` and `brand/email.md`; `seo-images` makes the graphic for each from the brand layouts.
 
 Give each agent the outputs of the earlier steps in full. They share no memory.
 
@@ -44,6 +45,10 @@ Start `seo-offpage` for the weekly monitoring and up to five new opportunities. 
 ## 4. Report
 
 Start `seo-reporting`. Relay its report to the owner and list everything now waiting on them: drafts to approve, change sets to approve, outreach drafts, questions for Alex.
+
+## Publishing
+
+New posts publish themselves after the hold on their tracker card, through the daily run (`seo-daily`), unless a person holds them or a must-check item is outstanding. Nothing in this weekly run publishes anything.
 
 ## If something fails
 
