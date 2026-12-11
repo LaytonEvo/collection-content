@@ -48,6 +48,15 @@ Save the proposal as a self-contained HTML page in the tracker's `docs` collecti
 
 Apply the change only when the tracker item's status is `approved`. Before applying: read the owner's note in `approval.note`, pull the live body again and save it as the rollback copy, and re-check prices and stock. After applying, read the article back and set the item to `done`.
 
+## Theme changes
+
+The live theme cannot be edited or published from here, and it changes often. When a theme change is `approved`:
+
+1. Read the live theme's name and the files the proposal touches. If they differ from what the proposal describes, stop, say what differs on the item, and set it back to `review`.
+2. Duplicate the live theme (`themeDuplicate`), named "<live theme name> + <change>". Make the approved edits in the copy only (`themeFilesUpsert`). Add any file the proposal lists to Files.
+3. Check the affected page in the copy's preview, validate any structured data, and put the preview link in the item's `links`.
+4. Leave the item `approved`, with `action` telling the owner to publish the copy in Shopify and then press the button. Publishing a theme is the owner's, always. Only one copy per item: if a copy already exists and the live theme has changed since, say so and ask before making another.
+
 ## Never
 
 - Never set `isPublished: true` except as set out under "Publishing a new post". Never set a future publish date.
